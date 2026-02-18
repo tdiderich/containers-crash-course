@@ -26,9 +26,7 @@ Anyone looking to learn containers, Kubernetes, and AWS container services throu
    | 7. ECS/Fargate | AWS-native serverless containers |
    | 8. AWS Inspector | Unified vulnerability scanning |
 
-3. **Stop when you're done** - Most people complete through Phase 8. That covers the core container and Kubernetes security concepts plus all three AWS deployment models.
-
-> **Note:** Phases 9-10 in the full TODOS.md are specific to internal tooling (Maze integration) and won't be relevant to most learners. Feel free to ignore them.
+3. **Celebrate!** - You just learned a lot of practical knowledge about Docker, Kubernetes, containers, and AWS. 
 
 ## Apps Used
 
